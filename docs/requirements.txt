@@ -2,6 +2,6 @@ sphinx==6.2.1
 sphinx_rtd_theme==1.2.2
 sphinx-rtd-dark-mode==1.2.4
 sphinx_copybutton==0.5.2
-sphinx-autobuild==2021.3.14
+sphinx-autobuild==2025.8.25
 tgcrypto==1.2.5
 tornado>=6.3.2 # not directly required, pinned by Snyk to avoid a vulnerability
